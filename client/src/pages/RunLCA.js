@@ -143,7 +143,7 @@ export default function RunLCA() {
               <Field label="Loop Closing Potential ($/kg)" name="loop_closing_potential_USD_per_kg" min={0} max={10} values={form} onChange={update} />
               <Field label="Reuse Potential (0–1)" name="reuse_potential_score" min={0} max={1} values={form} onChange={update} />
               <Field label="Repairability Score (0–1)" name="repairability_score" min={0} max={1} values={form} onChange={update} />
-              <Field label="Product Lifetime (years)" name="product_lifetime_years" min={0.1} max={50} step="0.5" values={form} onChange={update} />
+              <Field label="Product Lifetime (years)" name="product_lifetime_years" min={0} max={50} step="any" values={form} onChange={update} />
             </div>
           </div>
 
